@@ -1,0 +1,7 @@
+{
+  "name": "fixture-prisma-missing-direct-url",
+  "version": "1.0.0",
+  "dependencies": {
+    "@prisma/client": "^5.10.0"
+  }
+}

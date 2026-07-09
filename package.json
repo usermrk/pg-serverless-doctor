@@ -1,0 +1,43 @@
+{
+  "name": "pg-serverless-doctor",
+  "version": "0.1.0",
+  "description": "Statically diagnose serverless Postgres connection/pooling misconfigs (Supabase, Neon x Prisma, Drizzle). No DB connection, no credentials, reads local files only.",
+  "author": "usermrk",
+  "type": "module",
+  "bin": {
+    "pg-serverless-doctor": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs"
+  },
+  "keywords": [
+    "postgres",
+    "serverless",
+    "supabase",
+    "neon",
+    "prisma",
+    "drizzle",
+    "pgbouncer",
+    "connection-pooling",
+    "cli",
+    "doctor"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usermrk/pg-serverless-doctor.git"
+  },
+  "homepage": "https://github.com/usermrk/pg-serverless-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/usermrk/pg-serverless-doctor/issues"
+  }
+}
